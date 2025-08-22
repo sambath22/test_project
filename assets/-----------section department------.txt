@@ -1,0 +1,168 @@
+-----------section department-------------
+Emergency Department = នាយកដ្ឋានសង្គ្រោះបន្ទាន់
+Pediatric Department = ព្យាបាលកុមារ
+Gynecology Department = ព្យាបាលរោគស្ត្រី
+Cardiology Department = ព្យាបាលបេះដូង
+Neurology Department = ព្យាបាលសរសៃប្រសាទ 
+Psychiatry Department = ព្យាបាលចិត្តសាស្ត្រ 
+
+--------collapse-----------
+WHAT PEOPLE = 
+Usually Asked = 
+ What services does ProHealth offer? =
+ProHealth offers a wide range of medical and healthcare services tailored to your needs. = 
+How do I schedule an appointment with ProHealth?= 
+You can schedule an appointment online or by contacting our customer service team.= 
+Do you accept insurance?= 
+Yes, we accept most major insurance providers. Please confirm with our team for details.= 
+What should I bring to my appointment? = 
+Please bring a valid ID, insurance card, and any previous medical records if available. = 
+How do I request a prescription refill?= 
+ You can request a prescription refill through our online portal or by contacting our office directly.= 
+
+---
+មនុស្សអ្វី = 
+តែងតែសួរ = 
+ តើ ProHealth ផ្តល់សេវាកម្មអ្វីខ្លះ? =
+ProHealth ផ្តល់ជូននូវសេវាកម្មវេជ្ជសាស្រ្ត និងថែទាំសុខភាពជាច្រើនប្រភេទ ដែលតម្រូវតាមតម្រូវការរបស់អ្នក។ = 
+តើខ្ញុំត្រូវកំណត់ពេលណាត់ជួបជាមួយ ProHealth ដោយរបៀបណា?= 
+អ្នកអាចកំណត់ពេលណាត់ជួបតាមអ៊ីនធឺណិត ឬដោយទាក់ទងក្រុមសេវាកម្មអតិថិជនរបស់យើង។= 
+តើអ្នកទទួលយកការធានារ៉ាប់រងទេ? 
+បាទ/ចាស យើងទទួលយកអ្នកផ្តល់សេវាធានារ៉ាប់រងធំៗភាគច្រើន។ សូមបញ្ជាក់ជាមួយក្រុមការងាររបស់យើងសម្រាប់ព័ត៌មានលម្អិត។= 
+តើខ្ញុំគួរនាំយកអ្វីទៅការណាត់ជួបរបស់ខ្ញុំ? = 
+សូមនាំយកអត្តសញ្ញាណប័ណ្ណដែលមានសុពលភាព ប័ណ្ណធានារ៉ាប់រង និងកំណត់ត្រាវេជ្ជសាស្ត្រពីមុនមកប្រសិនបើមាន។ = 
+តើខ្ញុំស្នើសុំការបំពេញតាមវេជ្ជបញ្ជាដោយរបៀបណា?= 
+ អ្នកអាចស្នើសុំការបំពេញតាមវេជ្ជបញ្ជាតាមរយៈវិបផតថលអនឡាញរបស់យើង ឬដោយទាក់ទងការិយាល័យរបស់យើងដោយផ្ទាល់។=
+
+font-family: 'Battambang', Arial, Helvetica, sans-serif;
+
+
+----------------------------------------------
+WHAT OUR PATIENTS SAY =
+Discover the Stories of Health and Healing = 
+Allen Duarte = 
+California, USA = 
+ “I had a great experience with ProHealth. The staff were friendly and professional, and the doctor took the time to answer all my questions and address my concerns.” 
+
+----------
+Sophia Torres= 
+New York, USA= 
+  “I recently had to bring my child to ProHealth for a minor
+                    injury, and I was so impressed with the care he received.
+                    The pediatrician was great with him and made him feel at
+ease.” = 
+---------
+                    
+John Dupont = 
+Manhattan, USA = 
+“ProHealth has been a game-changer for me. The doctors are
+                    caring and highly skilled, and the staff is always friendly
+                    and accommodating. Highly recommend them!” = 
+-------------
+Emily Clark
+Texas, USA
+ “The online booking system was easy, and the staff were so
+                    welcoming. My doctor explained everything clearly and made
+                    me feel comfortable.”   = 
+
+------------
+David Johnson
+Chicago, USA
+“Excellent healthcare service. ProHealth is efficient,
+                    modern, and truly cares about their patients.” ==
+-----------
+Michael Lee
+Boston, USA
+ “Highly recommend ProHealth. The service was quick, the
+                    staff attentive, and the doctors extremely professional.” ==
+------------
+150+ patients are reviews about ProHealth
+------------------------------khmer -------------------------------
+
+អ្វីដែលអ្នកជំងឺរបស់យើងនិយាយ =
+ស្វែងយល់ពីរឿងរ៉ាវសុខភាព និងការព្យាបាល = 
+Allen Duarte = 
+កាលីហ្វ័រញ៉ា សហរដ្ឋអាមេរិក = 
+ "ខ្ញុំមានបទពិសោធន៍ដ៏អស្ចារ្យជាមួយ ProHealth ។ បុគ្គលិកមានភាពរួសរាយរាក់ទាក់ និងប្រកបដោយវិជ្ជាជីវៈ ហើយវេជ្ជបណ្ឌិតបានចំណាយពេលវេលាដើម្បីឆ្លើយសំណួរទាំងអស់របស់ខ្ញុំ និងដោះស្រាយកង្វល់របស់ខ្ញុំ។" 
+
+----------
+Sophia Torres = 
+ញូវយ៉ក សហរដ្ឋអាមេរិក = 
+  "ថ្មីៗនេះខ្ញុំត្រូវនាំកូនរបស់ខ្ញុំទៅ ProHealth សម្រាប់អនីតិជន
+                    របួស ហើយខ្ញុំមានការចាប់អារម្មណ៍យ៉ាងខ្លាំងចំពោះការថែទាំដែលគាត់បានទទួល។
+                    គ្រូពេទ្យកុមារគឺអស្ចារ្យជាមួយគាត់ហើយធ្វើឱ្យគាត់មានអារម្មណ៍
+ភាពងាយស្រួល។” = 
+---------
+                    
+John Dupont = 
+Manhattan សហរដ្ឋអាមេរិក = 
+“ProHealth គឺជាអ្នកផ្លាស់ប្តូរហ្គេមសម្រាប់ខ្ញុំ។ គ្រូពេទ្យគឺ
+                    យកចិត្តទុកដាក់ និងមានជំនាញខ្ពស់ ហើយបុគ្គលិកតែងតែរួសរាយរាក់ទាក់
+                    និងការស្នាក់នៅ។ សូមណែនាំពួកគេ!” =
+អេមីលី ក្លាក
+រដ្ឋតិចសាស់ សហរដ្ឋអាមេរិក
+ “ប្រព័ន្ធកក់សំបុត្រអនឡាញមានភាពងាយស្រួល ហើយបុគ្គលិកក៏ដូច្នោះដែរ។
+                    ស្វាគមន៍ គ្រូពេទ្យរបស់ខ្ញុំបានពន្យល់គ្រប់យ៉ាងយ៉ាងច្បាស់ និងធ្វើ
+                    ខ្ញុំមានអារម្មណ៍ស្រួល។”   = 
+
+------------
+លោក David Johnson
+ទីក្រុង Chicago សហរដ្ឋអាមេរិក
+"សេវាកម្មថែទាំសុខភាពដ៏ល្អឥតខ្ចោះ ProHealth មានប្រសិទ្ធភាព
+                    ទំនើប ហើយពិតជាយកចិត្តទុកដាក់ចំពោះអ្នកជំងឺរបស់ពួកគេ»។ ==
+----------
+ម៉ៃឃើលលី
+បូស្តុន សហរដ្ឋអាមេរិក
+ “សូមណែនាំ ProHealth យ៉ាងខ្លាំង។ សេវាកម្មរហ័សទាន់ចិត្ត
+                    បុគ្គលិក​យក​ចិត្ត​ទុក​ដាក់ ហើយ​គ្រូពេទ្យ​មាន​វិជ្ជាជីវៈ​ខ្លាំង​ណាស់»។ ==
+------------
+អ្នកជំងឺ 150+ គឺជាការពិនិត្យឡើងវិញអំពី ProHealth
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

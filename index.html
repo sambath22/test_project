@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <!-- bootrap CSS  -->
+    <link rel="stylesheet" href="assets/css/bootstrap.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <section class="testimonial cs_bg_filed align-items-center">
+      <div class="container">
+        <span>TESTIMONIALS</span>
+        <h2>What Our Patients Say</h2>
+        <!-- Swiper -->
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <!-- Slide 1 -->
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <img src="assets/img/testimonial_img_1.png" alt="profile" />
+                <div class="testimonial-name">Laurence Vendetta</div>
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                  I recently had to bring my child to ProHealth for a minor
+                  injury, and I was so impressed with the care. The pediatrician
+                  was great with him and made him feel at ease. The staff was
+                  kind and attentive.
+                </p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <img src="assets/img/testimonial_img_2.png" alt="profile" />
+                <div class="testimonial-name">Paulo Hubert</div>
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                  Wonderful experience at the clinic! Doctors were professional
+                  and friendly, and they made me feel comfortable from start to
+                  finish. Highly recommend for family healthcare.
+                </p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <img src="assets/img/testimonial_img_2.png" alt="profile" />
+                <div class="testimonial-name">Sophia James</div>
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">
+                  The service here is outstanding. They truly care about
+                  patients' well-being. The digital consultation was smooth and
+                  easy to access.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Custom Nav Buttons -->
+          <div class="swiper-nav">
+            <div class="custom-swiper-btn swiper-button-prev">←</div>
+            <div class="custom-swiper-btn swiper-button-next">→</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- DEPARTMENT SECTION [START] -->
+    <hr />
+
+    <section class="departments">
+      <h2>ឯកទេសព្យាបាល</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-lg-2 col-md-4 col-sm-6">
+          <div class="department-card">
+            <img src="assets/img/department1.svg" alt="សង្គ្រោះបន្ទាន់" />
+            <h5>សង្គ្រោះបន្ទាន់</h5>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 col-sm-6">
+          <div class="department-card">
+            <img src="assets/img/department2.svg" alt="ព្យាបាលកុមារ" />
+            <h5>ព្យាបាលកុមារ</h5>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 col-sm-6">
+          <div class="department-card">
+            <img src="assets/img/departmet3.svg" alt="ព្យាបាលរោគស្ត្រី" />
+            <h5>ព្យាបាលរោគស្ត្រី</h5>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 col-sm-6">
+          <div class="department-card">
+            <img src="assets/img/department4.svg" alt="ព្យាបាលបេះដូង" />
+            <h5>ព្យាបាលបេះដូង</h5>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 col-sm-6">
+          <div class="department-card">
+            <img src="assets/img/department5.svg" alt="ព្យាបាលសរសៃប្រសាទ" />
+            <h5>ព្យាបាលសរសៃប្រសាទ</h5>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 col-sm-6">
+          <div class="department-card">
+            <img src="assets/img/department6.svg" alt="ព្យាបាលចិត្តសាស្ត្រ" />
+            <h5>ព្យាបាលចិត្តសាស្ត្រ</h5>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr />
+
+    <!-- ===== FQA QUESTION SECTION [START]==== -->
+    <section class="faq">
+      <div class="faq-title">
+        <h2>អ្វីដែលអ្នកជំងឺ <span>តែងតែសួរ</span></h2>
+      </div>
+
+      <div class="accordion" id="faqAccordion">
+        <!-- Item 1 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseOne"
+            >
+              តើ ProHealth ផ្តល់សេវាកម្មអ្វីខ្លះ?
+            </button>
+          </h2>
+          <div
+            id="collapseOne"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body">
+              ProHealth ផ្តល់ជូននូវសេវាកម្មវេជ្ជសាស្រ្ត
+              និងថែទាំសុខភាពជាច្រើនប្រភេទ ដែលតម្រូវតាមតម្រូវការរបស់អ្នក
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo"
+            >
+              តើខ្ញុំត្រូវកំណត់ពេលណាត់ជួបជាមួយ ProHealth ដោយរបៀបណា?
+            </button>
+          </h2>
+          <div
+            id="collapseTwo"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body">
+              អ្នកអាចកំណត់ពេលណាត់ជួបតាមអ៊ីនធឺណិត
+              ឬដោយទាក់ទងក្រុមសេវាកម្មអតិថិជនរបស់យើង
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseThree"
+            >
+              តើអ្នកទទួលយកការធានារ៉ាប់រងទេ?
+            </button>
+          </h2>
+          <div
+            id="collapseThree"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body">
+              បាទ/ចាស យើងទទួលយកអ្នកផ្តល់សេវាធានារ៉ាប់រងធំៗភាគច្រើន។
+              សូមបញ្ជាក់ជាមួយក្រុមការងាររបស់យើងសម្រាប់ព័ត៌មានលម្អិត
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingFour">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseFour"
+            >
+              តើខ្ញុំគួរនាំយកអ្វីទៅការណាត់ជួបរបស់ខ្ញុំ?
+            </button>
+          </h2>
+          <div
+            id="collapseFour"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body">
+              សូមនាំយកអត្តសញ្ញាណប័ណ្ណដែលមានសុពលភាព ប័ណ្ណធានារ៉ាប់រង
+              និងកំណត់ត្រាវេជ្ជសាស្ត្រពីមុនមកប្រសិនបើមាន
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingFive">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseFive"
+            >
+              តើខ្ញុំស្នើសុំការបំពេញតាមវេជ្ជបញ្ជាដោយរបៀបណា?
+            </button>
+          </h2>
+          <div
+            id="collapseFive"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body">
+              អ្នកអាចស្នើសុំការបំពេញតាមវេជ្ជបញ្ជាតាមរយៈវិបផតថលអនឡាញរបស់យើង
+              ឬដោយទាក់ទងការិយាល័យរបស់យើងដោយផ្ទាល់។
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr />
+    <!-- ===== FQA QUESTION SECTION [END]==== -->
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <!-- swipper -->
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        loop: true,
+        grabCursor: true,
+        slidesPerView: 1,
+        spaceBetween: 30,
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        breakpoints: {
+          768: { slidesPerView: 2 },
+          1200: { slidesPerView: 3 },
+        },
+      });
+    </script>
+  </body>
+</html>

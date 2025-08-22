@@ -1,0 +1,249 @@
+@import url("https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* ======color=== */
+:root {
+  --text-color: #fff;
+  --text-primary: #1f1854;
+  --bg-color: #fff;
+  --primary: #bfe2f5;
+  --secondary: #317bc4;
+  --accent: #99abc3;
+}
+body {
+  font-family: "Kantumruy Pro", sans-serif;
+  background: #f8f9fa;
+}
+.testimonial {
+  max-width: 1200px;
+  margin: 80px auto;
+  text-align: center;
+  padding: 20px;
+}
+.testimonial h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #004a8f;
+}
+.testimonial-card {
+  background: #fff;
+  padding: 40px 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+.testimonial-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-name {
+  font-weight: 600;
+  font-size: 18px;
+  color: #004a8f;
+  margin-top: 10px;
+}
+
+.stars {
+  margin: 10px 0;
+  color: #00aaff;
+  font-size: 18px;
+}
+
+.testimonial-text {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+/* Hide default swiper arrows */
+.swiper-button-next,
+.swiper-button-prev {
+  display: none !important;
+}
+
+/* Custom buttons like your screenshot */
+.custom-swiper-btn {
+  width: 42px;
+  height: 42px;
+  border: 2px solid #0077ff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #0077ff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: transparent;
+  margin: 0 6px;
+}
+
+.custom-swiper-btn:hover {
+  background: #0077ff;
+  color: #fff;
+}
+
+.swiper-nav {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+/* Pagination dots */
+.swiper-pagination {
+  margin-top: 15px;
+}
+
+.swiper-pagination-bullet {
+  background: #00aaff;
+  opacity: 0.5;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+}
+.cs_bg_filed {
+  background-image: url("../img/testimonial_bg.svg");
+}
+.cs_bg_filed {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* ========DEPARTMENT SECTION START============== */
+:root {
+  --text-primary: #1f1854;
+  --bg-color: #ffffff;
+  --primary: #bfe2f5;
+  --secondary: #317bc4;
+}
+
+body {
+  background: #f8f9fa;
+}
+
+.departments {
+  background: url(../img/department_bg.svg) no-repeat center/cover;
+  border-radius: 20px;
+  padding: 80px 20px;
+  margin: 50px auto;
+  max-width: 1200px;
+  text-align: center;
+}
+
+.departments h2 {
+  font-weight: 700;
+  font-size: 48px;
+  color: #fff;
+  margin-bottom: 60px;
+}
+
+.department-card {
+  background: var(--bg-color);
+  border-radius: 15px;
+  padding: 30px 20px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.department-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.department-card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+}
+
+.department-card h5 {
+  font-weight: 600;
+  font-size: 20px;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+/* ==========DEPARTMENT SECTION [END]============== */
+
+/* ==========FQA SECTION [START]============== */
+
+.faq {
+  max-width: 750px;
+  margin: auto;
+}
+.faq .faq-title {
+  margin-bottom: 40px;
+}
+
+.faq .faq-title h2 {
+  color: #3b82f6;
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.faq .faq-title span {
+  text-align: center;
+  margin-bottom: 40px;
+  /* font-size: 30px; */
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.faq .accordion .accordion-item {
+  border: none;
+  margin-bottom: 15px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  background: #fff;
+}
+
+.accordion-button {
+  background: #fff;
+  padding: 18px 20px;
+  font-size: 17px;
+  font-weight: 500;
+  border: none;
+  box-shadow: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+.accordion-button:not(.collapsed)::after {
+  transform: rotate(180deg);
+}
+
+.faq .accordion .accordion-item .accordion-body {
+  font-weight: 400;
+  padding: 18px 20px;
+  background: #f9fbfd;
+  color: #1f1f1f;
+  font-size: 16px;
+}
+/* ==========FQA SECTION [END]============== */
